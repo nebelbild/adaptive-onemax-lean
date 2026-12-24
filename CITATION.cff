@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use the formal proofs."
+title: "Adaptive OneMax in Lean 4"
+type: software
+authors:
+  - family-names: Amano
+    given-names: Yu
+license: MIT
+version: "1.0.0"
+references:
+  - type: generic
+    title: "The Query Complexity of OneMax Under Local Generation and Delayed Scoring"
+    authors:
+      - family-names: Amano
+        given-names: Yu
+    publisher:
+      name: alphaXiv
+    year: 2026
+    doi: 10.83249/eb9g-ph80
+    url: https://www.alphaxiv.org/abs/2612.adaptive-queries-onemax-complexity
